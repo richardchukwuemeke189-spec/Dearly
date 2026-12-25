@@ -49,7 +49,7 @@ function SpecialPage() {
           </span>
 
           <h1>
-            Hello, <span>beautiful soul.</span>
+            Hello, <span>mamah.</span>
           </h1>
 
           <p>
